@@ -1,6 +1,6 @@
 ## Shortcut Diffusion with Cumulative Self-Consistency Loss (ST-CSL)
 
-This repository contains the implementation of the ICLR 2026 paper:
+This repository contains the pytorch implementation of the ICLR 2026 paper:
 
 **Enhancing Shortcut Models with Cumulative Self-Consistency Loss for One-Step Diffusion**
 OpenReview link: https://openreview.net/forum?id=cZqAk87Lu4
