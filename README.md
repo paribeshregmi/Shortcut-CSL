@@ -92,6 +92,15 @@ python eval.py --train_type ST-CSL --shortcut_steps 4 --checkpoint_file model_Di
 
 ---
 
+## 📚 Code References
+
+Parts of the implementation are adapted or modified from the following repositories:
+
+* [https://github.com/kvfrans/shortcut-models](https://github.com/kvfrans/shortcut-models)
+* [https://github.com/facebookresearch/DiT/](https://github.com/facebookresearch/DiT/)
+
+We thank the authors for making their code publicly available.
+
 ## 📚 Citation
 
 If you find this work useful, please cite:
