@@ -1,8 +1,8 @@
-# Shortcut Diffusion with Cumulative Self-Consistency Loss (ST-CSL)
+# Shortcut Diffusion Training with Cumulative Self-Consistency Loss (ST-CSL)
 
 This repository contains the **official PyTorch implementation** of the ICLR 2026 paper:
 
-**Enhancing Shortcut Models with Cumulative Self-Consistency Loss for One-Step Diffusion**
+**Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View**\
 📄 OpenReview: [https://openreview.net/forum?id=cZqAk87Lu4](https://openreview.net/forum?id=cZqAk87Lu4)
 
 ---
@@ -14,7 +14,7 @@ Shortcut diffusion models aim to generate high-quality samples in very few steps
 ### ✨ This repository includes:
 
 * **Baseline Shortcut Model (ST)**
-* **Our method: Shortcut + CSL (ST-CSL)**
+* **Our method: ST-CSL**
 * **Training and evaluation on CelebAHQ256**
 
 ---
@@ -98,7 +98,7 @@ If you find this work useful, please cite:
 
 ```bibtex
 @inproceedings{Regmi2026:ST-CSL,
-  title={Enhancing Shortcut Models with Cumulative Self-Consistency Loss for One-Step Diffusion},
+  title={Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View},
   author={Regmi, Paribesh and Ghimire, Sandesh and Li, Rui},
   booktitle={International Conference on Learning Representations (ICLR)},
   year={2026},
