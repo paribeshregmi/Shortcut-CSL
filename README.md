@@ -107,11 +107,11 @@ If you find this work useful, please cite:
 
 ```bibtex
 @inproceedings{Regmi2026:ST-CSL,
-  title={Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View},
-  author={Regmi, Paribesh and Ghimire, Sandesh and Li, Rui},
-  booktitle={International Conference on Learning Representations (ICLR)},
-  year={2026},
-  url={https://openreview.net/forum?id=cZqAk87Lu4}
+title={Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View},
+author={Paribesh Regmi and Sandesh Ghimire and Rui Li},
+booktitle={The Fourteenth International Conference on Learning Representations (ICLR)},
+year={2026},
+url={https://openreview.net/forum?id=cZqAk87Lu4}
 }
 ```
 ---
